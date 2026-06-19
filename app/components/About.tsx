@@ -6,7 +6,7 @@ export default function About() {
 
   const stats = [
     { value: '1+ yr', label: 'Professional Experience' },
-    { value: '4+', label: 'OAuth Integrations Built' },
+    { value: '$0→Prod', label: 'Stripe Metered Billing Architected from Scratch' },
     { value: '85%', label: 'Response Time Reduction' },
     { value: '3.49', label: 'GPA, BS Computer Science' },
   ];

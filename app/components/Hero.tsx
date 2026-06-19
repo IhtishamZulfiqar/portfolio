@@ -51,13 +51,13 @@ export default function Hero() {
 
         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap', marginBottom: '2.5rem' }}>
           <a href="#projects" style={{
-            background: 'var(--accent)', color: '#fff',
+            background: 'transparent', color: 'var(--text)',
             padding: '0.75rem 1.75rem', borderRadius: 10, textDecoration: 'none',
-            fontWeight: 600, fontSize: '0.95rem', transition: 'all 0.2s',
-            boxShadow: '0 4px 20px var(--accent-glow)',
+            fontWeight: 600, fontSize: '0.95rem', border: '1.5px solid var(--border)',
+            transition: 'all 0.2s',
           }}
-            onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-2px)'; e.currentTarget.style.boxShadow = '0 8px 30px var(--accent-glow)'; }}
-            onMouseLeave={e => { e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.boxShadow = '0 4px 20px var(--accent-glow)'; }}
+            onMouseEnter={e => { e.currentTarget.style.borderColor = 'var(--accent)'; e.currentTarget.style.color = 'var(--accent)'; }}
+            onMouseLeave={e => { e.currentTarget.style.borderColor = 'var(--border)'; e.currentTarget.style.color = 'var(--text)'; }}
           >View Projects</a>
           <a href="#contact" style={{
             background: 'transparent', color: 'var(--text)',

@@ -19,7 +19,7 @@ const projects = [
   {
     name: 'Maritime Vessel Compliance Bot',
     subtitle: 'Slack Automation - Client Project @ Cybros.Dev',
-    period: '2025',
+    period: 'May 2026 – Jun 2026',
     description: 'Refactored and optimized a production Slack bot for maritime vessel compliance checking, achieving an 85% reduction in response time (3–5 minutes down to under 15 seconds).',
     bullets: [
       'Eliminated redundant browser launches via persistent BrowserSession class',
@@ -84,8 +84,8 @@ function Card({ project }: { project: typeof projects[0] }) {
       {project.badge && (
         <span style={{
           position: 'absolute', top: '1.25rem', right: '1.25rem',
-          background: project.highlight ? 'var(--accent)' : 'var(--accent-glow)',
-          color: project.highlight ? '#fff' : 'var(--accent)',
+          background: 'var(--accent-glow)',
+          color: 'var(--accent)',
           padding: '0.2rem 0.6rem', borderRadius: 6, fontSize: '0.72rem', fontWeight: 700,
         }}>{project.badge}</span>
       )}

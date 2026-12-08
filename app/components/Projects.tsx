@@ -5,7 +5,7 @@ const projects = [
   {
     name: 'WeaveData',
     subtitle: 'Multi-Tenant Data Warehouse Platform',
-    period: 'Nov 2025 – Present',
+    period: 'Nov 2025 - Present',
     description: 'Architected and implemented a production multi-tenant data warehouse platform with end-to-end Stripe metered billing including capped and flexible budget flows, usage tracking across rows and team members, and tier-based subscription pricing.',
     bullets: [
       'Built OAuth integrations for Salesforce, Shopify, Jira, QuickBooks, and WooCommerce with secure token storage via Azure Key Vault',
@@ -15,12 +15,29 @@ const projects = [
     tags: ['Django REST Framework', 'Next.js', 'Stripe', 'Azure', 'OAuth', 'Azure Key Vault'],
     highlight: true,
     badge: 'Production',
+    url: 'https://weavedata.co.uk/',
+  },
+  {
+    name: 'Cmobiler',
+    subtitle: 'Mobile Marketplace - Cybros.Dev Product',
+    period: 'Oct 2026 - Present',
+    description: 'Mobile phone marketplace where vendors register as sellers and publish their own listings. Redesigned the complete platform and extended it with vendor shops and an AI-ready MCP server.',
+    bullets: [
+      'Redesigned the complete web platform end to end',
+      'Added subdomain-based shops so each vendor gets their own storefront',
+      'Built an MCP server (super admin token or OAuth) that lets an AI assistant view vendor details, write content, process orders, update listings, and create up to 50 new listings from a single prompt',
+      'Deployed on Dokploy',
+    ],
+    tags: ['MCP', 'OAuth', 'Subdomain Routing', 'UI Redesign', 'Dokploy'],
+    highlight: false,
+    badge: 'Production',
+    url: 'https://cmobiler.com/',
   },
   {
     name: 'Maritime Vessel Compliance Bot',
     subtitle: 'Slack Automation - Client Project @ Cybros.Dev',
-    period: 'May 2026 – Jun 2026',
-    description: 'Refactored and optimized a production Slack bot for maritime vessel compliance checking, achieving an 85% reduction in response time (3–5 minutes down to under 15 seconds).',
+    period: 'May 2026 - Jun 2026',
+    description: 'Refactored and optimized a production Slack bot for maritime vessel compliance checking, achieving an 85% reduction in response time (3-5 minutes down to under 15 seconds).',
     bullets: [
       'Eliminated redundant browser launches via persistent BrowserSession class',
       'Parallelized 6 independent API calls using ThreadPoolExecutor',
@@ -30,6 +47,36 @@ const projects = [
     tags: ['Python', 'Slack API', 'ThreadPoolExecutor', 'Automation', 'YAML'],
     highlight: false,
     badge: '85% Faster',
+    url: null,
+  },
+  {
+    name: 'Gradingly',
+    subtitle: 'CEFR Assessment Platform - Cybros.Dev',
+    period: 'Jul 2025 - Dec 2025',
+    description: 'Contributed to a language assessment platform aligned with CEFR levels, implementing frontend improvements and backend API integrations for student and school hierarchies.',
+    bullets: [
+      'Implemented Next.js frontend components for assessment workflows',
+      'Integrated backend APIs for student progress tracking',
+      'Supported hierarchical data structures for school and student management',
+    ],
+    tags: ['React.js', 'Next.js', 'Python', 'Django'],
+    highlight: false,
+    badge: null,
+    url: 'https://www.gradingly.com/',
+  },
+  {
+    name: 'ERPNext POS Customization',
+    subtitle: 'Client Project @ Cybros.Dev',
+    period: 'Oct 2026 - Nov 2026',
+    description: 'Customized the open-source ERPNext POS screen for a restaurant client.',
+    bullets: [
+      'Customized the POS screen design and added an offline billing approach for receipt generation',
+      'Configured it to the client\'s requirements and deployed on Dokploy',
+    ],
+    tags: ['ERPNext', 'Frappe', 'Dokploy'],
+    highlight: false,
+    badge: null,
+    url: null,
   },
   {
     name: 'School Management System',
@@ -44,20 +91,7 @@ const projects = [
     tags: ['ASP.NET Core', 'C#', 'SQL Server', 'Bootstrap', 'MVC'],
     highlight: false,
     badge: null,
-  },
-  {
-    name: 'Gradingly',
-    subtitle: 'CEFR Assessment Platform - Cybros.Dev',
-    period: 'Jul 2025 - Present',
-    description: 'Contributed to a language assessment platform aligned with CEFR levels, implementing frontend improvements and backend API integrations for student and school hierarchies.',
-    bullets: [
-      'Implemented Next.js frontend components for assessment workflows',
-      'Integrated backend APIs for student progress tracking',
-      'Supported hierarchical data structures for school and student management',
-    ],
-    tags: ['React.js', 'Next.js', 'Python', 'Django'],
-    highlight: false,
-    badge: null,
+    url: null,
   },
 ];
 
@@ -93,7 +127,12 @@ function Card({ project }: { project: typeof projects[0] }) {
       <div style={{ marginBottom: '0.25rem', paddingRight: project.badge ? '6rem' : 0 }}>
         <h3 style={{ fontWeight: 800, fontSize: '1.15rem', color: 'var(--text)', marginBottom: '0.2rem' }}>{project.name}</h3>
         <p style={{ color: 'var(--accent)', fontSize: '0.82rem', fontWeight: 600, marginBottom: '0.2rem' }}>{project.subtitle}</p>
-        <p style={{ color: 'var(--text-muted)', fontSize: '0.78rem' }}>{project.period}</p>
+        <p style={{ color: 'var(--text-muted)', fontSize: '0.78rem' }}>
+          {project.period}
+          {project.url && (
+            <> · <a href={project.url} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)', fontWeight: 600 }}>Visit ↗</a></>
+          )}
+        </p>
       </div>
 
       <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: 1.65, margin: '0.85rem 0' }}>{project.description}</p>

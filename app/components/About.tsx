@@ -5,7 +5,7 @@ export default function About() {
   const ref = useScrollFade();
 
   const stats = [
-    { value: '1+ yr', label: 'Professional Experience' },
+    { value: '1.5+ yrs', label: 'Professional Experience' },
     { value: '$0→Prod', label: 'Stripe Metered Billing Architected from Scratch' },
     { value: '85%', label: 'Response Time Reduction' },
     { value: '3.49', label: 'GPA, BS Computer Science' },

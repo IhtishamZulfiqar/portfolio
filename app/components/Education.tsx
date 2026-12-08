@@ -38,7 +38,7 @@ export default function Education() {
                 <p style={{ color: 'var(--accent)', fontWeight: 600, fontSize: '0.9rem' }}>Virtual University of Pakistan</p>
               </div>
               <div style={{ textAlign: 'right' }}>
-                <p style={{ color: 'var(--text-muted)', fontSize: '0.85rem', fontWeight: 500 }}>Nov 2021 – Sep 2025</p>
+                <p style={{ color: 'var(--text-muted)', fontSize: '0.85rem', fontWeight: 500 }}>Nov 2021 - Sep 2025</p>
                 <div style={{
                   background: 'var(--accent-glow)', color: 'var(--accent)',
                   padding: '0.2rem 0.7rem', borderRadius: 6, fontSize: '0.8rem', fontWeight: 700,

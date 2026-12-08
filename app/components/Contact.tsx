@@ -24,7 +24,7 @@ export default function Contact() {
           Open to new opportunities, collaborations, and interesting projects.
         </p>
 
-        {/* Contact cards — 2 column grid */}
+        {/* Contact cards - 2 column grid */}
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginBottom: '2rem' }}>
           {contacts.map(c => (
             <div key={c.label} style={{
@@ -60,7 +60,7 @@ export default function Contact() {
           ))}
         </div>
 
-        {/* Download button — consistent with hero style */}
+        {/* Download button - consistent with hero style */}
         <a href="/Hafiz Ihtisham Zulfiqar.pdf" download style={{
           display: 'inline-flex', alignItems: 'center', gap: '0.4rem',
           background: 'transparent', color: 'var(--text-secondary)',

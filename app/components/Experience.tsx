@@ -3,24 +3,36 @@ import { useScrollFade } from '../hooks/useScrollFade';
 
 const jobs = [
   {
-    title: 'Associate Software Engineer',
+    title: 'Full Stack Engineer',
     company: 'Cybros.Dev',
-    period: 'Jul 2025 – Present',
+    period: 'Jan 2026 - Present',
     type: 'Full-time · On-site',
     location: 'Lahore, Pakistan',
     points: [
-      'Architected Stripe metered billing system with capped and flexible budget flows, tier-based pricing, and usage tracking across rows and team members.',
-      'Built OAuth integrations for Salesforce, Shopify, Jira, QuickBooks, and WooCommerce with secure token storage via Azure Key Vault.',
-      'Programmatically triggered and tracked Azure Data Factory pipelines with long-polling for real-time status updates.',
-      'Implemented role-based access control, team management, and credential verification for multi-source DB connections (MySQL, PostgreSQL, MSSQL, Azure SQL).',
-      'Built frontend improvements in Next.js for CEFR-aligned assessment workflows.',
+      'Continued on WeaveData as a Software Engineer: Stripe metered billing with capped and flexible budget flows, OAuth integrations (Salesforce, Shopify, Jira, QuickBooks, WooCommerce) with Azure Key Vault, and Azure Data Factory pipeline orchestration.',
+      'Optimized a production maritime vessel compliance Slack bot, cutting response time by 85% (3-5 minutes to under 15 seconds).',
+      'Redesigned Cmobiler, a mobile marketplace, added subdomain-based vendor shops, and built an MCP server that lets an AI assistant manage vendors, orders, content, and bulk listings.',
+      'Customized ERPNext POS for a restaurant client (offline billing, receipt configuration).',
+      'Deployed projects on Dokploy.',
     ],
-    tags: ['Django REST Framework', 'Next.js', 'Stripe', 'Azure', 'OAuth', 'TypeScript'],
+    tags: ['Django REST Framework', 'Next.js', 'Python', 'Stripe', 'Azure', 'MCP', 'Dokploy'],
+  },
+  {
+    title: 'Associate Software Engineer',
+    company: 'Cybros.Dev',
+    period: 'Jul 2025 - Dec 2025',
+    type: 'Full-time · On-site',
+    location: 'Lahore, Pakistan',
+    points: [
+      'Built frontend improvements in Next.js and backend API integrations for Gradingly, a CEFR-aligned assessment platform.',
+      'Started on WeaveData (Nov 2025), implementing role-based access control, team management, and credential verification for multi-source DB connections (MySQL, PostgreSQL, MSSQL, Azure SQL).',
+    ],
+    tags: ['Next.js', 'React', 'Django REST Framework', 'TypeScript'],
   },
   {
     title: 'Internship Trainee',
     company: 'Cybros.Dev',
-    period: 'Apr 2025 – Jun 2025',
+    period: 'Apr 2025 - Jun 2025',
     type: '3 months',
     location: 'Lahore, Pakistan',
     points: [
@@ -33,7 +45,7 @@ const jobs = [
   {
     title: 'Intern - .NET Developer',
     company: 'Punjab Information Technology Board (PITB)',
-    period: 'Jan 2025 – Mar 2025',
+    period: 'Jan 2025 - Mar 2025',
     type: 'Full-time · On-site',
     location: 'Lahore, Pakistan',
     points: [

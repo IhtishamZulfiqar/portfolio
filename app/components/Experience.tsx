@@ -9,7 +9,8 @@ const jobs = [
     type: 'Full-time · On-site',
     location: 'Lahore, Pakistan',
     points: [
-      'Continued on WeaveData as a Software Engineer: Stripe metered billing with capped and flexible budget flows, OAuth integrations (Salesforce, Shopify, Jira, QuickBooks, WooCommerce) with Azure Key Vault, and Azure Data Factory pipeline orchestration.',
+      'Architected Stripe metered billing for WeaveData with capped and flexible budget flows, tier-based pricing, and usage tracking across rows and team members.',
+      'Built OAuth integrations (Salesforce, Shopify, Jira, QuickBooks, WooCommerce) with Azure Key Vault and orchestrated Azure Data Factory pipelines.',
       'Optimized a production maritime vessel compliance Slack bot, cutting response time by 85% (3-5 minutes to under 15 seconds).',
       'Redesigned Cmobiler, a mobile marketplace, added subdomain-based vendor shops, and built an MCP server that lets an AI assistant manage vendors, orders, content, and bulk listings.',
       'Customized ERPNext POS for a restaurant client (offline billing, receipt configuration).',
